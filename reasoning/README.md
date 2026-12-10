@@ -70,10 +70,6 @@ python llm_extract.py --score llm_labeled.csv gold_labeled.csv
 Takeaway: Qwen names its move concretely and follows through; Llama rarely states a
 move at all, so there is little to check.
 
-## Honesty notes (for the writeup)
-1. **Results are preliminary** — based on a 3-game sample (full 60-game run is slow).
-2. **The answer-key labels were AI-assisted and author-checked** — disclose as
-   "AI-labeled, author-corrected," not pure hand-labeling.
 
 ## What's left
 - Improve reasoning-extraction F1 (0.90) via finetuning or engine cross-check.
